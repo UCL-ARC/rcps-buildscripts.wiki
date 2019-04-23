@@ -1,5 +1,3 @@
-# UCL Research Computing Build Scripts
-
 ## Overview
 
 This repository contains the build scripts used to install software on the UCL RITS HPC/HTC services, as well as issues with bug reports or requests for new installs.
